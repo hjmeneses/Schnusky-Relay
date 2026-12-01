@@ -1,0 +1,47 @@
+# Secretos — nunca versionar
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+.env
+.env.*
+!.env.example
+**/secrets/
+oci_api_key*
+
+# IaC (Terraform / OpenTofu)
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+*.tfvars
+!*.tfvars.example
+.terraform.lock.hcl.bak
+
+# Rust / Tauri
+target/
+apps/manager/src-tauri/gen/
+
+# Node
+node_modules/
+dist/
+.vite/
+*.log
+
+# Go
+services/relay-agent/bin/
+*.test
+coverage.out
+
+# SO / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Medios de prueba generados
+tests/**/out/
+*.flv
